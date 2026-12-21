@@ -144,7 +144,7 @@ dialog input[type=text],dialog input[type=date]{width:100%;background:#fff;borde
     <div class="sec">Tamanho</div>
     <div id="pd_tam"></div>
     <div class="sec">Quantidade</div>
-    <div class="qtd"><button type="button" id="pd_menos" aria-label="Diminuir">−</button><span id="pd_q">2</span><button type="button" id="pd_mais" aria-label="Aumentar">+</button></div>
+    <div class="qtd"><button type="button" id="pd_menos" aria-label="Diminuir">−</button><span id="pd_q">1</span><button type="button" id="pd_mais" aria-label="Aumentar">+</button></div>
     <div class="linha">
       <button type="button" class="btn" id="btnPedidoCancelar">Cancelar</button>
       <button type="submit" class="btn ouro">Adicionar à sacola</button>
@@ -155,7 +155,7 @@ dialog input[type=text],dialog input[type=date]{width:100%;background:#fff;borde
 <dialog id="dlgCarrinho">
   <h3>Sua sacola</h3>
   <div id="cart_itens"></div>
-  <div id="cart_resto" hidden="">
+  <div id="cart_resto">
     <div class="sec">Cupom de desconto</div>
     <div class="q2"><input type="text" id="cp_cod" placeholder="Digite o cupom" autocomplete="off"><button type="button" class="btn" id="cp_ok">Aplicar</button></div>
     <div id="cp_msg" class="nota"></div>
@@ -169,9 +169,9 @@ dialog input[type=text],dialog input[type=date]{width:100%;background:#fff;borde
   </div>
   <div class="linha">
     <button type="button" class="btn" id="cart_fechar">Continuar comprando</button>
-    <button type="button" class="btn ouro" id="cart_enviar" disabled="">Enviar pedido pelo WhatsApp</button>
+    <button type="button" class="btn ouro" id="cart_enviar">Enviar pedido pelo WhatsApp</button>
   </div>
-  <div style="text-align:center"><button type="button" class="link" id="cart_limpar" hidden="">Esvaziar sacola</button></div>
+  <div style="text-align:center"><button type="button" class="link" id="cart_limpar">Esvaziar sacola</button></div>
 </dialog>
 
 <dialog id="dlgLoja">
@@ -289,7 +289,7 @@ gratis acima = 300" style="height: 150px;"></textarea>
 ]</script>
 
 <script id="cfg" type="application/json">{"repo":"jeanlucan34-coder/JLDA-Perfumaria","branch":"main","path":"index.html","salt":"fHW2GRWo3rVhOOqyPci5Ag==","iv":"BljJS6yZnX93mq9I","ct":"71DHpQ6f/QE68+BMeulYerLy3WhCM0gAb/BUjqzYc6lJq2hw+hY4+npPpYaLoQOxEdgdUqXXt6Den25W80QDZUF+gG6YolGZ1GBL2MsbWS0b7AAUjIKQLEnZqeRvnM9TxO1YAHCPX/h9SYrGcw=="}</script>
-<script id="loja" type="application/json">{"cupons":[{"h":"fbbcf0d45a0f67036550f1482988465015a4b0e03baa51de28cfc2004a7ae37a","dica":"KA••••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"e5e303a3c712acc800dee0fdd4268e83c7d01adf5072f43daf7ab1c5ac15cb9c","dica":"CL••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"3ccdef4c8067948990124f15f4670366c7468ba74baab84232f7a824bab3a06a","dica":"ID••••••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"9c050145b086b1dce2a1154793d31c62d58f089f718c757f268e2abe57b35ee3","dica":"BE••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"7c0c4e1c90076a4cdb37a983b57f54bfafdaf20fe76ef74f42c0c3ab8dc5caee","dica":"RP••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"5f54a4cce2f689c89f31818a9c5bd927e832609d08807016b6f8f65343a92e50","dica":"RA••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"9b274a839b4b4e557afbf99c948e65e67802100f1db9c681e3611a4cc1ae1c63","dica":"LB••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"12cc79a52a3fbf54c798d8759db4f96e5298821840c2c174cf6cea2ac7ce0638","dica":"CH••••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"915faf6247ef04a2caa1a3d61bb19777e7718c9a44330ab91a806beccc04f9d1","dica":"GA••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"f96ceea91d29a732bdf6639847a1d31d21c7fd998713df3c3bd8da4012f9484a","dica":"RA•••••","tipo":"percentual","valor":10,"min":0,"ate":""}],"frete":"# Minas Gerais (interior)\nMG = 18 | 2-5\n# Sudeste\nSP = 22 | 3-6\nRJ = 22 | 3-6\nES = 22 | 3-6\n# Centro-Oeste\nDF = 28 | 5-9\nGO = 28 | 5-9\nMT = 28 | 5-9\nMS = 28 | 5-9\n# Sul\nPR = 28 | 5-9\nSC = 28 | 5-9\nRS = 28 | 5-9\n# Nordeste\nBA = 35 | 7-12\nSE = 35 | 7-12\nAL = 35 | 7-12\nPE = 35 | 7-12\nPB = 35 | 7-12\nRN = 35 | 7-12\nCE = 35 | 7-12\nPI = 35 | 7-12\nMA = 35 | 7-12\n# Norte\nTO = 40 | 8-14\nPA = 40 | 8-14\n# Norte (distante)\nAM = 50 | 10-20\nRR = 50 | 10-20\nAP = 50 | 10-20\nAC = 50 | 10-20\nRO = 50 | 10-20\n# Frete grátis\ngratis acima = 250","pix":"jeanlucan34@gmail.com"}</script>
+<script id="loja" type="application/json">{"cupons":[{"h":"fbbcf0d45a0f67036550f1482988465015a4b0e03baa51de28cfc2004a7ae37a","dica":"KA••••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"e5e303a3c712acc800dee0fdd4268e83c7d01adf5072f43daf7ab1c5ac15cb9c","dica":"CL••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"3ccdef4c8067948990124f15f4670366c7468ba74baab84232f7a824bab3a06a","dica":"ID••••••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"9c050145b086b1dce2a1154793d31c62d58f089f718c757f268e2abe57b35ee3","dica":"BE••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"7c0c4e1c90076a4cdb37a983b57f54bfafdaf20fe76ef74f42c0c3ab8dc5caee","dica":"RP••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"5f54a4cce2f689c89f31818a9c5bd927e832609d08807016b6f8f65343a92e50","dica":"RA••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"9b274a839b4b4e557afbf99c948e65e67802100f1db9c681e3611a4cc1ae1c63","dica":"LB••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"12cc79a52a3fbf54c798d8759db4f96e5298821840c2c174cf6cea2ac7ce0638","dica":"CH••••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"915faf6247ef04a2caa1a3d61bb19777e7718c9a44330ab91a806beccc04f9d1","dica":"GA••••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"f96ceea91d29a732bdf6639847a1d31d21c7fd998713df3c3bd8da4012f9484a","dica":"RA•••••","tipo":"percentual","valor":10,"min":0,"ate":""},{"h":"f18de17d22bb793e3ca5e5e649c26ff651f1bd0bef327bbb3a7e27d751543b2d","dica":"CA••••","tipo":"percentual","valor":10,"min":0,"ate":""}],"frete":"# Minas Gerais (interior)\nMG = 18 | 2-5\n# Sudeste\nSP = 22 | 3-6\nRJ = 22 | 3-6\nES = 22 | 3-6\n# Centro-Oeste\nDF = 28 | 5-9\nGO = 28 | 5-9\nMT = 28 | 5-9\nMS = 28 | 5-9\n# Sul\nPR = 28 | 5-9\nSC = 28 | 5-9\nRS = 28 | 5-9\n# Nordeste\nBA = 35 | 7-12\nSE = 35 | 7-12\nAL = 35 | 7-12\nPE = 35 | 7-12\nPB = 35 | 7-12\nRN = 35 | 7-12\nCE = 35 | 7-12\nPI = 35 | 7-12\nMA = 35 | 7-12\n# Norte\nTO = 40 | 8-14\nPA = 40 | 8-14\n# Norte (distante)\nAM = 50 | 10-20\nRR = 50 | 10-20\nAP = 50 | 10-20\nAC = 50 | 10-20\nRO = 50 | 10-20\n# Frete grátis\ngratis acima = 250","pix":"jeanlucan34@gmail.com"}</script>
 
 <script>
 // ===== CONFIGURAÇÃO =====
